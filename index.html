@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#111317" />
+  <meta name="description" content="Clear the depot: send each bus to a bay so every passenger boards a bus of their colour. Don't deadlock." />
+  <title>Depot Dash</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header id="hud" class="hud">
+      <div class="stat"><span class="k">Level</span><span id="level" class="v">1</span></div>
+      <div class="stat"><span class="k">Waiting</span><span id="left" class="v">0</span></div>
+      <div class="stat"><span class="k">Buses</span><span id="buses" class="v">0</span></div>
+      <div class="actions">
+        <button id="hint" class="btn" title="Hint">Hint</button>
+        <button id="restart" class="btn icon" title="Restart level" aria-label="Restart level">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M12.5 1.5v3h-3" /></svg>
+        </button>
+        <button id="help-btn" class="btn icon" title="How to play" aria-label="How to play">?</button>
+      </div>
+    </header>
+
+    <canvas id="board" aria-label="Depot Dash game board"></canvas>
+
+    <section id="overlay" class="overlay" hidden>
+      <div class="card">
+        <h2 id="ov-title"></h2>
+        <p id="ov-text"></p>
+        <button id="ov-action" class="btn primary"></button>
+      </div>
+    </section>
+
+    <section id="help" class="overlay" hidden>
+      <div class="card">
+        <h2>How to play</h2>
+        <ol>
+          <li>Tap a bus. It drives off in the direction of its arrow, if nothing is in the way.</li>
+          <li>It parks in a free bay at the top. Passengers board from the front of the queue, only onto a bus of their own colour.</li>
+          <li>A full bus leaves and frees its bay. The number on a bus is its free seats.</li>
+          <li>If every bay is taken and none fits the next passenger, it's a deadlock. Plan ahead.</li>
+        </ol>
+        <p class="dim">Every level can be won. Stuck? Tap Hint.</p>
+        <button id="help-close" class="btn primary">Play</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
