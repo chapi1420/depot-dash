@@ -8,8 +8,9 @@ A colour-matching bus puzzle. Clear the depot by sending buses to the boarding b
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 <p align="center">
-  <img src="docs/level-1.png" width="300" alt="Level 1" />
-  <img src="docs/level-40.png" width="300" alt="Level 40" />
+  <img src="docs/title.png" width="260" alt="Title screen" />
+  <img src="docs/level-1.png" width="260" alt="Level 1, a bus driving off" />
+  <img src="docs/level-30.png" width="260" alt="Level 30" />
 </p>
 
 ## Rules
@@ -49,15 +50,16 @@ No build step and no dependencies: plain JavaScript modules and a canvas.
 │   ├── game.js      # rules: blocking, parking, boarding, departures, deadlock
 │   ├── level.js     # generator: lot placement, queue planning, difficulty calibration
 │   ├── solver.js    # depth-first search for a win; hints
-│   ├── render.js    # canvas drawing and animation
+│   ├── render.js    # canvas drawing: cached pseudo-3D sprites, animation timeline, particles
+│   ├── audio.js     # synthesized sound effects (Web Audio)
 │   └── main.js      # input, HUD, progress (saved in the browser)
+├── fonts/           # Fredoka (SIL Open Font License)
 ├── sw.js, manifest.webmanifest   # installable, works offline
 └── tests/           # node:test
 ```
 
 ## Roadmap
 
-- Sound and haptics
 - Daily puzzle with a shared seed
 - Colour-blind mode (a symbol per colour)
 - Locked bays that open as you progress

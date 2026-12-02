@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Collect the game files
-        run: mkdir site && cp -r index.html styles.css manifest.webmanifest sw.js src icons site/
+        run: mkdir site && cp -r index.html styles.css manifest.webmanifest sw.js src icons fonts site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,8 +1,9 @@
 // Offline support: keep the game files cached, refresh them in the background.
-const CACHE = "depot-dash-v1";
+const CACHE = "depot-dash-v2";
 const FILES = [
   "./", "./index.html", "./styles.css", "./manifest.webmanifest",
-  "./src/main.js", "./src/game.js", "./src/level.js", "./src/render.js", "./src/solver.js",
+  "./src/main.js", "./src/game.js", "./src/level.js", "./src/render.js", "./src/solver.js", "./src/audio.js",
+  "./fonts/fredoka-latin.woff2",
   "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png",
 ];
 
