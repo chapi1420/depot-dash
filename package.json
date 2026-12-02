@@ -1,0 +1,12 @@
+{
+  "name": "depot-dash",
+  "version": "0.1.0",
+  "description": "A colour-matching bus puzzle with guaranteed-solvable levels.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
